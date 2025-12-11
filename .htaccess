@@ -1,0 +1,9 @@
+# Optional: Pretty URLs and basic security
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Redirect index.php to root
+  RewriteRule ^$ index.php [L]
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes

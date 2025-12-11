@@ -1,0 +1,40 @@
+[{
+	"id": "r1",
+	"title": "2023 - bio Scheme",
+	"grade": "Grade 12",
+	"medium": "Tamil",
+	"term": "Term 1",
+	"year": "2024",
+	"type": "Scheme",
+	"file": ""
+},
+{
+	"id": "r2",
+	"title": "2024 Pure Maths Marking Scheme",
+	"grade": "Grade 12",
+	"medium": "Tamil",
+	"term": "Term 1",
+	"year": "2024",
+	"type": "Scheme",
+	"file": ""
+},
+{
+	"id": "r3",
+	"title": "Common General Test",
+	"grade": "Grade 12",
+	"medium": "English",
+	"term": "Term 1",
+	"year": "2024",
+	"type": "Exam Paper",
+	"file": ""
+},
+{
+	"id": "r4",
+	"title": "Mathematics - Grade 09 (Term 3 2023)",
+	"grade": "Grade 09",
+	"medium": "Tamil",
+	"term": "Term 3",
+	"year": "2023",
+	"type": "Exam Paper",
+	"file": ""
+}]
